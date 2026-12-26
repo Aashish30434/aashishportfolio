@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aashish Gautam - Portfolio</title>
+    <style>
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        
+        body {
+            background-color: #f7f1e5;
+            color: #1f1a17;
+            padding: 40px 24px;
+            line-height: 1.75;
+        }
+
+        
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+        }
+
+        
+        header {
+            text-align: center;
+            padding: 32px 16px;
+            border-bottom: 1px solid #d6c7b2;
+            margin-bottom: 36px;
+        }
+
+        header h1 {
+            font-size: 34px;
+            letter-spacing: 1px;
+            color: #1f1a17;
+        }
+
+        .tagline {
+            margin-top: 10px;
+            font-size: 15px;
+            font-style: italic;
+            letter-spacing: 1.2px;
+            color: #6b533b;
+        }
+
+        
+        .row {
+            display: flex;
+            gap: 32px;
+            margin-bottom: 36px;
+        }
+
+        
+        .box,
+        .honey,
+        .ram {
+            border-radius: 12px;
+            padding: 34px;
+            flex: 1;
+            margin-bottom: 36px;
+        }
+
+        
+        .row .box,
+        .row .honey,
+        .row .ram {
+            margin-bottom: 0;
+        }
+
+       
+        .box {
+            background-color: #fffdf9;
+            border: 1px solid #dfd3c3;
+            color: #3a312b;
+        }
+
+        
+        .honey {
+            font-style: italic;
+            background-color: #fbf5ea;
+            border: 1px solid #b5895a;
+            color: #2c1e14;
+            padding: 36px 40px;
+        }
+
+        
+        .ram {
+            font-style: italic;
+            background-color: #f3eadb;
+            border: 1px solid #c9a679;
+            color: #3b2618;
+        }
+
+      
+        .box h2,
+        .honey h2,
+        .ram h2 {
+            font-size: 22px;
+            margin-bottom: 18px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #e5dacb;
+            color: #1f1a17;
+        }
+
+        .box p {
+            color: #3a312b;
+            line-height: 1.8;
+            margin-bottom: 14px;
+        }
+
+        .box p:last-child {
+            margin-bottom: 0;
+        }
+
+       
+        .image-box {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 38px;
+        }
+
+        .image-box img {
+            width: 230px;
+            height: 230px;
+            object-fit: cover;
+            border-radius: 12px;
+            border: 1px solid #cbbba6;
+        }
+
+        .form-group {
+            margin-bottom: 16px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 6px;
+            font-size: 14px;
+            color: #4a3f37;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 10px 12px;
+            background-color: #f9f4eb;
+            border: 1px solid #c8b8a3;
+            border-radius: 6px;
+            color: #1f1a17;
+            font-size: 14px;
+        }
+
+        button {
+            background-color: #241c17;
+            color: #fdfaf4;
+            border: none;
+            padding: 12px 22px;
+            border-radius: 6px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 6px;
+        }
+
+        ul {
+            list-style-position: inside;
+            color: #3b2618;
+            line-height: 2.15;
+        }
+
+        
+        .fond {
+            font-size: 20px;
+            font-weight: 300;
+            font-style: italic;
+            line-height: 1.85;
+        }
+
+       
+        .mentor-row {
+            display: flex;
+            gap: 28px;
+            align-items: center;
+        }
+
+        .mentor-row img {
+            width: 160px;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 12px;
+            border: 1px solid #cbbba6;
+        }
+
+        /* Stack columns on smaller screens */
+        @media (max-width: 700px) {
+            body {
+                padding: 24px 16px;
+            }
+
+            .row,
+            .mentor-row {
+                flex-direction: column;
+                gap: 24px;
+            }
+
+        .box{
+            padding: 24px;
+        }
+            .honey{
+                padding: 24px;
+            }
+            .ram {
+                padding: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <h1>Aashish Gautam</h1>
+            <p class="tagline">Full-Stack Web Developer & Crafting Clean Code & Thoughtful Digital Experiences</p>
+        </header>
+
+        <!-- Profile Image -->
+        <div class="box image-box">
+            <img src="WhatsApp Image 2026-12-07 at 14.54.20.jpeg" alt="Aashish Gautam">
+        </div>
+
+        <!-- About Me -->
+        <div class="honey">
+            <h2>About Me</h2>
+            <p class="fond">
+                Hello! I am Aashish Gautam, a passionate web developer building modern and responsive web applications. I enjoy solving problems with code and developing full-stack projects using the MERN stack.
+            </p>
+        </div>
+        <style>
+    .projects-section {
+        background-color: #fffdf9;
+        border: 1px solid #dfd3c3;
+        border-radius: 12px;
+        padding: 34px;
+        margin-bottom: 36px;
+    }
+
+    .projects-section h2 {
+        font-size: 22px;
+        margin-bottom: 18px;
+        padding-bottom: 10px;
+        border-bottom: 1px solid #e5dacb;
+        color: #1f1a17;
+    }
+
+    .projects-grid-row {
+        display: flex;
+        gap: 32px;
+        margin-bottom: 24px;
+    }
+
+    .projects-grid-row:last-child {
+        margin-bottom: 0;
+    }
+
+    .project-btn {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 70px;
+        background-color: #241c17;
+        color: #fdfaf4;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 16px;
+        border-radius: 8px;
+    }
+
+    @media (max-width: 700px) {
+        .projects-section {
+            padding: 24px;
+        }
+
+        .projects-grid-row {
+            flex-direction: column;
+            gap: 16px;
+        }
+    }
+</style>
+
+<section class="projects-section">
+    <h2>Projects</h2>
+    <div class="projects-grid-row">
+        <a class="project-btn" href="#">Project 1</a>
+        <a class="project-btn" href="#">Project 2</a>
+    </div>
+    <div class="projects-grid-row">
+        <a class="project-btn" href="#">Project 3</a>
+        <a class="project-btn" href="#">Project 4</a>
+    </div>
+</section>
+
+        <!-- Contact Information & Skills -->
+        <div class="row">
+            <div class="box">
+                <h2>Contact Information</h2>
+                <form>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" placeholder="Enter your email">
+                    </div>
+                    <div class="form-group">
+                        <label>Phone</label>
+                        <input type="tel" placeholder="Enter your phone number">
+                    </div>
+                    <div class="form-group">
+                        <label>GitHub</label>
+                        <input type="url" placeholder="Enter your GitHub link">
+                    </div>
+                    <div class="form-group">
+                        <label>Location</label>
+                        <input type="text" placeholder="Enter your location">
+                    </div>
+                    <button type="submit">Submit</button>
+                </form>
+            </div>
+
+            <div class="ram">
+                <h2>MERN Stack Skills</h2>
+                <ul>
+                    <li>MongoDB</li>
+                    <li>Express.js</li>
+                    <li>React.js</li>
+                    <li>Node.js</li>
+                    <li>HTML, CSS & JavaScript</li>
+                    <li>Git & GitHub</li>
+                </ul>
+            </div>
+        </div>
+
+        
+        <div class="row">
+            <div class="honey">
+                <h2>Hobbies & Interests</h2>
+                <ul>
+                    <li>Strength training, calisthenics & staying active</li>
+                    <li>Exploring UI design, visual aesthetics & photo editing</li>
+                    <li>Watching anime & following football</li>
+                    <li>Building creative structures & experimenting in games</li>
+                </ul>
+            </div>
+
+            <div class="box">
+                <h2>Vision Grid Academy Experience</h2>
+                <p>
+                    My time at <strong>Vision Grid Academy</strong> gave me a structured foundation in full-stack web development, moving from core markup and styling to backend APIs and database workflows.
+                </p>
+                <p>
+                    Working with mentorship from <strong>Shahil Dhakal</strong> helped me debug faster, think more clearly about project structure, and turn classroom concepts into real applications.
+                </p>
+            </div>
+        </div>
+
+       
+        <div class="box">
+            <h2>Education & Mentorship</h2>
+            <div class="mentor-row">
+                <img src="WhatsApp Image 2026-12-07 at 14.59.19.jpeg" alt="Shahil Dhakal">
+                <p>
+                    I learned my MERN stack web development course from <strong>Vision Grid Academy</strong> with guidance and mentorship from <strong>Shahil Dhakal</strong>.
+                </p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
